@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2
+
+Send test notification for ntfy and Slack, an ntfy access token in Settings, your own certificate authority through the new `extra_ca_certs` option, encrypted MQTT (TLS), rain gauges that reset at a set time such as 09:00, the radar drawn over the map again with a loop that no longer goes blank after a few zooms, Settings Devices in three plain views with every weather service listed, every notification channel on one page, a calmer interface and calmer dark themes, map answers kept across a restart, and History that opens faster.
+
 ## 1.1.3
 
 Remove probe that holds for a soil sensor its origin still offers, a Removed probes list with Show again under Settings, Sensors, the restart notice kept in view after Go to restart in setup, and the libz-sys, quinn-udp and rustix security updates.
