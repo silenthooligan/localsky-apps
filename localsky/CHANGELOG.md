@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4
+
+A new installation starts from **Open web UI**: the first setup step opens in Home Assistant, and LocalSky starts by itself with your settings at the end, without a restart by hand. Setup has a short way for weather only and shows the free weather services for the place you picked. LocalSky says when a sprinkler controller or every weather source has gone silent, since when, and what that means for watering. A home without a weather station or sprinklers no longer sees empty cards. History and Devices show their rows at once, also on a phone, and on wide screens what belongs together stands together. Stored sensor readings take about a tenth of the space, also in Home Assistant backups; the ones you have are moved in the background after the update.
+
 ## 1.2.3
 
 Pages open with their values in them, also on a phone that is still downloading the app, and the app is about half as large to download. An open page keeps one connection to the server instead of three, so a third open tab no longer waits for good. The server keeps the animated radar's pictures and shares them with every device, so several tablets no longer use up the radar source's request limit; Home Assistant backups leave them out. In Australia, the Bureau of Meteorology's radar is a second source for the map. A deleted rule, restriction or schedule comes back with Undo, and every settings page saves the same way. A reading no source reports is unknown in Home Assistant instead of 0.
