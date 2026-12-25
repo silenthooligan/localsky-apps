@@ -1,6 +1,6 @@
 # Run LocalSky on Home Assistant OS
 
-This app runs the LocalSky server: weather collection, irrigation planning, history, and the web interface. The optional [HACS integration](https://github.com/silenthooligan/localsky-ha) adds the server's entities and actions to Home Assistant.
+This app runs the LocalSky server: weather collection, irrigation planning, history, and the web interface. The optional [LocalSky integration](https://github.com/silenthooligan/localsky-ha) adds the server's entities and actions to Home Assistant.
 
 ## First setup
 
@@ -51,7 +51,7 @@ ntfy and Slack each have **Send test notification**. If your ntfy server or MQTT
 |---|---|
 | App does not start | Open the app log and check for a port conflict or data-directory error. |
 | No station readings | Check LocalSky's Devices status and whether broadcasts reach the host. |
-| HA entities are missing | Install and pair the HACS integration; the app alone does not create them. |
+| HA entities are missing | Install the LocalSky integration from **Settings → Marketplace** (HACS before Home Assistant 2026.11) and pair it; the app alone does not create them. |
 | HA passthrough reports HTTP 500 | Read the LocalSky technical details and HA log at the same timestamp. In 0.9.2, mapped entity reads can recover a failed bulk request. |
 | Irrigation is held | Open Watering decisions for the zone's reason and missing inputs. |
 

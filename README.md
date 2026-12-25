@@ -29,7 +29,7 @@ Running Home Assistant Container? Install the [LocalSky Docker container](https:
 | Package | Its job |
 |---|---|
 | **This app** | Runs the LocalSky server and web interface |
-| **[HACS integration](https://github.com/silenthooligan/localsky-ha)** | Adds LocalSky weather, sensors, valves, and actions to Home Assistant |
+| **[LocalSky integration](https://github.com/silenthooligan/localsky-ha)** | Adds LocalSky weather, sensors, valves, and actions to Home Assistant. Install it from **Settings → Marketplace** (HACS before Home Assistant 2026.11) |
 
 Install the companion integration if you want LocalSky entities in dashboards and automations. It connects to this app or to a LocalSky server running elsewhere.
 
@@ -47,7 +47,7 @@ For Tempest, choose which application receives the local UDP feed. If HA's Weath
 
 The app keeps configuration and history in its persistent data directory. Home Assistant backups include that data; LocalSky also offers its own backup download.
 
-Update through the app store after reviewing the release notes. The app, the [HACS integration](https://github.com/silenthooligan/localsky-ha) and the [server](https://github.com/silenthooligan/localsky) share one version number; update the app and the integration together. Verify zone bindings and run limits before enabling automatic watering.
+Update through the app store after reviewing the release notes. The app, the [LocalSky integration](https://github.com/silenthooligan/localsky-ha) and the [server](https://github.com/silenthooligan/localsky) share one version number; update the app and the integration together. Verify zone bindings and run limits before enabling automatic watering.
 
 Every release is built natively for amd64 and arm64 from the published server image. Both must start, answer health checks, serve the interface, run without root and pass a security scan before the app store offers them.
 
