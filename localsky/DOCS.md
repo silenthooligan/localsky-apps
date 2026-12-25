@@ -4,12 +4,12 @@ This app runs the LocalSky server: weather collection, irrigation planning, hist
 
 ## First setup
 
-1. Start the app and open `http://YOUR_HA_HOST:8090`. **Open web UI** and the sidebar work once setup is finished; in 1.2.3 and earlier they end on a missing page before that.
+1. Start the app and choose **Open web UI**. Setup asks first whether LocalSky is for **Weather and watering** or **Weather only**; weather only is the short way, and watering can be added later.
 2. Set your location and timezone.
 3. Add weather sources. If HA already receives your station, choose HA passthrough.
 4. Add a supported controller if you want irrigation. Check its connection and zone bindings.
 5. Set each zone's plants, soil, application rate, and run limit.
-6. Finish setup and review the Irrigation page before enabling unattended watering.
+6. Finish setup. LocalSky starts by itself with your settings and opens the dashboard. Review the Irrigation page before enabling unattended watering.
 
 All of these settings remain editable in LocalSky. [Full setup guide](https://localsky.io/docs/getting-started).
 

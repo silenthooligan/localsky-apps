@@ -9,7 +9,7 @@ LocalSky uses your weather, soil, and watering history to plan each zone's next 
 
 [![Latest release](https://img.shields.io/github/v/release/silenthooligan/localsky-apps?label=release)](https://github.com/silenthooligan/localsky-apps/releases/latest)
 
-**New in 1.2:** a calmer interface with Devices and Notifications settings in full view, **Send test notification** for ntfy and Slack, encrypted MQTT, your own certificate authority, and rain gauges that reset at a set time such as 09:00. The radar is drawn over the map again, and the server keeps its pictures for every device. [What changed](localsky/CHANGELOG.md)
+**New in 1.2:** setup that starts from **Open web UI** and ends on a running dashboard, with a short way for weather only, a calmer interface with Devices and Notifications settings in full view, **Send test notification** for ntfy and Slack, encrypted MQTT, your own certificate authority, and rain gauges that reset at a set time such as 09:00. The radar is drawn over the map again, and the server keeps its pictures for every device. [What changed](localsky/CHANGELOG.md)
 
 ## Install
 
@@ -18,7 +18,7 @@ LocalSky uses your weather, soil, and watering history to plan each zone's next 
 1. Add this repository to **Settings → Apps → App store → Repositories**:
    `https://github.com/silenthooligan/localsky-apps`
 2. Install **LocalSky**, then start it.
-3. Open `http://YOUR_HA_HOST:8090` and follow setup. Afterward, **Open web UI** and the sidebar work too.
+3. Choose **Open web UI** and follow setup. It opens at the first step, and LocalSky starts with your settings when you finish.
 
 Supported architectures: **amd64** and **aarch64**. The app needs port **8090** available on the host.
 
