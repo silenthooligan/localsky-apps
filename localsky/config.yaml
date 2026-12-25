@@ -33,6 +33,9 @@ panel_icon: mdi:sprinkler-variant
 panel_title: LocalSky
 # Stop during backups so the SQLite history database is captured consistently.
 backup: cold
+# Radar pictures the server can fetch again, at most 200 MB.
+backup_exclude:
+  - "**/radar-tiles"
 webui: http://[HOST]:[PORT:8090]/
 watchdog: http://[HOST]:[PORT:8090]/api/v1/info
 # Home Assistant's ssl folder, read only, for the extra_ca_certs option.

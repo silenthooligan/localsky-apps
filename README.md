@@ -9,7 +9,7 @@ LocalSky uses your weather, soil, and watering history to plan each zone's next 
 
 [![Latest release](https://img.shields.io/github/v/release/silenthooligan/localsky-apps?label=release)](https://github.com/silenthooligan/localsky-apps/releases/latest)
 
-**New in 1.2:** a calmer interface with Devices and Notifications settings in full view, **Send test notification** for ntfy and Slack, encrypted MQTT, your own certificate authority, and rain gauges that reset at a set time such as 09:00. The radar is drawn over the map again. [What changed](localsky/CHANGELOG.md)
+**New in 1.2:** a calmer interface with Devices and Notifications settings in full view, **Send test notification** for ntfy and Slack, encrypted MQTT, your own certificate authority, and rain gauges that reset at a set time such as 09:00. The radar is drawn over the map again, and the server keeps its pictures for every device. [What changed](localsky/CHANGELOG.md)
 
 ## Install
 
