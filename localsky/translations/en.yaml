@@ -10,3 +10,10 @@ configuration:
     description: >-
       Server log verbosity. Debug and trace raise only LocalSky's own log
       namespaces, so transport-layer chatter stays quiet.
+  extra_ca_certs:
+    name: Your own certificate authority
+    description: >-
+      Name of a PEM file with root certificates in Home Assistant's ssl
+      folder, such as my-ca.pem. LocalSky trusts it for ntfy, MQTT and every
+      other encrypted connection, in addition to the usual authorities. Leave
+      empty if your servers use public certificates.

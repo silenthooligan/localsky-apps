@@ -35,9 +35,14 @@ panel_title: LocalSky
 backup: cold
 webui: http://[HOST]:[PORT:8090]/
 watchdog: http://[HOST]:[PORT:8090]/api/v1/info
+# Home Assistant's ssl folder, read only, for the extra_ca_certs option.
+map:
+  - type: ssl
+    read_only: true
 options:
   home_assistant: true
   log_level: info
 schema:
   home_assistant: bool
   log_level: list(error|warn|info|debug|trace)
+  extra_ca_certs: str?

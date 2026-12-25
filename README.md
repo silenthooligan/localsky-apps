@@ -7,16 +7,9 @@ This app installs the LocalSky server on your Home Assistant OS machine. It incl
 
 LocalSky uses your weather, soil, and watering history to plan each zone's next run. You can also use it for weather alone.
 
-LocalSky 1.0.0 is the first stable release, including the unreleased 0.9.4 work.
-It brings Quick Run, an app-wide watering strip with Stop, Field Green and
-Classic Blue theme choices, searchable settings, and clearer setup and history.
-The Feedback button remains available.
+[![Latest release](https://img.shields.io/github/v/release/silenthooligan/localsky-apps?label=release)](https://github.com/silenthooligan/localsky-apps/releases/latest)
 
-The release workflow builds amd64 and arm64 on native runners against the
-published base image's exact digest. Both wrappers must pass isolated startup,
-health, web assets, non-root execution, clean shutdown and security scans before
-version/latest images and the app-store manifest advance. This verifies the
-package itself; it does not replace testing an installation under Supervisor.
+**New in 1.2:** a calmer interface with Devices and Notifications settings in full view, **Send test notification** for ntfy and Slack, encrypted MQTT, your own certificate authority, and rain gauges that reset at a set time such as 09:00. The radar is drawn over the map again. [What changed](localsky/CHANGELOG.md)
 
 ## Install
 
@@ -44,6 +37,8 @@ Install the companion integration if you want LocalSky entities in dashboards an
 
 Connect supported stations and controllers directly, or use HA weather sensors through passthrough. The default `home_assistant` app option enables the Supervisor connection without a separate HA token.
 
+MQTT brokers, including Home Assistant's Mosquitto app, can be reached with or without encryption. For a certificate from your own authority, name its file in the `extra_ca_certs` option.
+
 For Tempest, choose which application receives the local UDP feed. If HA's WeatherFlow integration already receives it, LocalSky can use the HA readings.
 
 [App configuration and networking →](localsky/DOCS.md)
@@ -52,6 +47,8 @@ For Tempest, choose which application receives the local UDP feed. If HA's Weath
 
 The app keeps configuration and history in its persistent data directory. Home Assistant backups include that data; LocalSky also offers its own backup download.
 
-Update through the app store after reviewing the release notes. Verify zone bindings and run limits before enabling automatic watering.
+Update through the app store after reviewing the release notes. The app, the [HACS integration](https://github.com/silenthooligan/localsky-ha) and the [server](https://github.com/silenthooligan/localsky) share one version number; update the app and the integration together. Verify zone bindings and run limits before enabling automatic watering.
+
+Every release is built natively for amd64 and arm64 from the published server image. Both must start, answer health checks, serve the interface, run without root and pass a security scan before the app store offers them.
 
 [App guide](localsky/DOCS.md) · [LocalSky documentation](https://localsky.io/docs/) · [Report a packaging issue](https://github.com/silenthooligan/localsky-apps/issues)

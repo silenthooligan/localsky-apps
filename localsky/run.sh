@@ -34,6 +34,12 @@ if [ "$(opt_bool '.home_assistant')" = "true" ] && [ -n "${SUPERVISOR_TOKEN:-}" 
   export HA_TOKEN="$SUPERVISOR_TOKEN"
 fi
 
+# Your own certificate authority: a file in Home Assistant's ssl folder.
+CA_FILE="$(opt '.extra_ca_certs')"
+if [ -n "$CA_FILE" ]; then
+  export LOCALSKY_EXTRA_CA_CERTS="/ssl/${CA_FILE#/ssl/}"
+fi
+
 # Web Push: per-install VAPID P-256 keypair, generated once on first boot.
 # Browsers only register the service worker over HTTPS, so push stays
 # dormant until the instance is fronted by TLS; the keys cost nothing.

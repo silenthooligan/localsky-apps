@@ -19,6 +19,7 @@ All of these settings remain editable in LocalSky. [Full setup guide](https://lo
 |---|---|---|
 | `home_assistant` | `true` | Enables the Supervisor API connection for HA device import and passthrough. No separate HA URL or access token is needed for this connection. |
 | `log_level` | `info` | Sets LocalSky log detail. Use `debug` when collecting evidence for a problem. |
+| `extra_ca_certs` | empty | Name of a PEM file with your own root certificates in Home Assistant's `ssl` folder, such as `my-ca.pem`. LocalSky trusts it in addition to the usual authorities. |
 
 These options configure the app wrapper. Configure weather sources, irrigation, accounts, and notifications inside LocalSky.
 
@@ -41,6 +42,8 @@ Before an update, take a backup and read the release notes. Update the app and c
 ## Notifications
 
 The app creates Web Push keys on first boot. Browser push also requires an HTTPS origin, browser support, and subscription permission. Direct HTTP access on a LAN does not meet the HTTPS requirement. Configure delivery in LocalSky's Notifications settings.
+
+ntfy and Slack each have **Send test notification**. If your ntfy server or MQTT broker uses a certificate from your own authority, put the authority's root certificate in the `ssl` folder, name it in `extra_ca_certs` and restart the app. [Certificates in the LocalSky guide](https://localsky.io/docs/notifications).
 
 ## When something goes wrong
 
