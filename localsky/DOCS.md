@@ -4,7 +4,7 @@ This app runs the LocalSky server: weather collection, irrigation planning, hist
 
 ## First setup
 
-1. Start the app and select **Open web UI**.
+1. Start the app and open `http://YOUR_HA_HOST:8090`. **Open web UI** and the sidebar work once setup is finished; in 1.2.3 and earlier they end on a missing page before that.
 2. Set your location and timezone.
 3. Add weather sources. If HA already receives your station, choose HA passthrough.
 4. Add a supported controller if you want irrigation. Check its connection and zone bindings.

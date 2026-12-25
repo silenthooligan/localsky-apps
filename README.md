@@ -18,7 +18,7 @@ LocalSky uses your weather, soil, and watering history to plan each zone's next 
 1. Add this repository to **Settings → Apps → App store → Repositories**:
    `https://github.com/silenthooligan/localsky-apps`
 2. Install **LocalSky**, then start it.
-3. Select **Open web UI** and follow setup.
+3. Open `http://YOUR_HA_HOST:8090` and follow setup. Afterward, **Open web UI** and the sidebar work too.
 
 Supported architectures: **amd64** and **aarch64**. The app needs port **8090** available on the host.
 
