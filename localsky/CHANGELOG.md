@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.3
+
+Pages open with their values in them, also on a phone that is still downloading the app, and the app is about half as large to download. An open page keeps one connection to the server instead of three, so a third open tab no longer waits for good. The server keeps the animated radar's pictures and shares them with every device, so several tablets no longer use up the radar source's request limit; Home Assistant backups leave them out. In Australia, the Bureau of Meteorology's radar is a second source for the map. A deleted rule, restriction or schedule comes back with Undo, and every settings page saves the same way. A reading no source reports is unknown in Home Assistant instead of 0.
+
 ## 1.2.2
 
 Send test notification for ntfy and Slack, an ntfy access token in Settings, your own certificate authority through the new `extra_ca_certs` option, encrypted MQTT (TLS), rain gauges that reset at a set time such as 09:00, the radar drawn over the map again with a loop that no longer goes blank after a few zooms, Settings Devices in three plain views with every weather service listed, every notification channel on one page, a calmer interface and calmer dark themes, map answers kept across a restart, and History that opens faster.
