@@ -33,7 +33,9 @@ If HA's WeatherFlow integration already listens on UDP 50222, disable or remove 
 
 ## Backups and updates
 
-The persistent `/data` directory contains LocalSky's configuration, identity, and history. Home Assistant includes it in app backups and stops the app briefly for a consistent backup. LocalSky also offers a downloadable backup under Settings.
+The persistent `/data` directory contains LocalSky's configuration, identity, and history. Home Assistant includes it in app backups and stops the app briefly for a consistent backup.
+
+LocalSky also makes a backup every night by itself and keeps the newest three, in its own data directory. **Settings > Advanced > Backup and restore** in LocalSky shows the last one and has **Download** beside it. Home Assistant's backups leave these copies out, because they hold the same data again.
 
 Before an update, take a backup and read the release notes. Update the app and companion integration to matching releases. Afterward, check the version, source health, and zone status in LocalSky.
 
