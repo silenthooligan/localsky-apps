@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.5
+
+- **A restart no longer ends the morning's watering.** LocalSky goes on with what was still owed, and no zone gets more than the plan gave it.
+- **A backup every night by itself.** The newest three are kept. **Settings > Advanced > Backup and restore** shows the last one and has **Download** beside it. Home Assistant backups leave these copies out, so they do not grow.
+- **ESPHome devices water directly**, without MQTT, and Rachio runs from the time LocalSky was off are added to History.
+- **Weather sources, controllers and zones work as soon as you save them.** A restart is asked for only when an old controller does not confirm that its valves are closed, or when the location changes.
+- **Removing** a weather source, a Home Assistant bridge, a zone or a soil probe happens at once and can be undone, with its saved password and its readings.
+- **Connect this device** for push alerts works from the first start.
+- A valve counts as closed only when its controller has confirmed it, also over MQTT, and a controller that does not answer says **Offline**.
+- Phones: pages open sooner and hold still while they load, and every button is large enough for a finger.
+- The integration installs from the Home Assistant Marketplace. The guide says what to do if you come from HACS.
+
 ## 1.2.4
 
 A new installation starts from **Open web UI**: the first setup step opens in Home Assistant, and LocalSky starts by itself with your settings at the end, without a restart by hand. Setup has a short way for weather only and shows the free weather services for the place you picked. LocalSky says when a sprinkler controller or every weather source has gone silent, since when, and what that means for watering. A home without a weather station or sprinklers no longer sees empty cards. History and Devices show their rows at once, also on a phone, and on wide screens what belongs together stands together. Stored sensor readings take about a tenth of the space, also in Home Assistant backups; the ones you have are moved in the background after the update.
