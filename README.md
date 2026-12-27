@@ -1,5 +1,4 @@
-<p align="center"><img src="localsky/icon.png" alt="" width="88" height="88"></p>
-<h1 align="center">LocalSky for Home Assistant OS</h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silenthooligan/localsky/main/docs/assets/brand/wordmark-dark.svg"><img src="https://raw.githubusercontent.com/silenthooligan/localsky/main/docs/assets/brand/wordmark-light.svg" alt="LocalSky" width="380"></picture><br>for Home Assistant OS</h1>
 <p align="center"><strong>Run LocalSky alongside Home Assistant.</strong></p>
 <p align="center"><a href="https://localsky.io/docs/home-assistant-app">Installation guide</a> · <a href="https://demo.localsky.io">Try LocalSky</a> · <a href="https://github.com/silenthooligan/localsky">Main project</a></p>
 
