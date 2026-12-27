@@ -1,6 +1,6 @@
 # Run LocalSky on Home Assistant OS
 
-This app runs the LocalSky server: weather collection, irrigation planning, history, and the web interface. The optional [LocalSky integration](https://github.com/silenthooligan/localsky-ha) adds the server's entities and actions to Home Assistant.
+This app runs the LocalSky server: weather collection, irrigation planning, history, and the web interface. The optional [LocalSky integration](https://github.com/silenthooligan/localsky-ha#readme) adds the server's entities and actions to Home Assistant.
 
 ## First setup
 

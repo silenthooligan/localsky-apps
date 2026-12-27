@@ -1,6 +1,6 @@
 # LocalSky app
 
-Packages the released [LocalSky](https://github.com/silenthooligan/localsky)
+Packages the released [LocalSky](https://github.com/silenthooligan/localsky#readme)
 container image as a Home Assistant app: local-first weather hub and smart
 irrigation engine for Tempest, Ecowitt, and OpenSprinkler hardware.
 
