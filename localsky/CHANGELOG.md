@@ -2,27 +2,78 @@
 
 ## 1.2.5
 
-- **A restart no longer ends the morning's watering.** LocalSky goes on with what was still owed, and no zone gets more than the plan gave it.
-- **A backup every night by itself.** The newest three are kept. **Settings > Advanced > Backup and restore** shows the last one and has **Download** beside it. Home Assistant backups leave these copies out, so they do not grow.
-- **ESPHome devices water directly**, without MQTT, and Rachio runs from the time LocalSky was off are added to History.
-- **Weather sources, controllers and zones work as soon as you save them.** A restart is asked for only when an old controller does not confirm that its valves are closed, or when the location changes.
-- **Removing** a weather source, a Home Assistant bridge, a zone or a soil probe happens at once and can be undone, with its saved password and its readings.
-- **Connect this device** for push alerts works from the first start.
-- A valve counts as closed only when its controller has confirmed it, also over MQTT, and a controller that does not answer says **Offline**.
-- Phones: pages open sooner and hold still while they load, and every button is large enough for a finger.
-- The integration installs from the Home Assistant Marketplace. The guide says what to do if you come from HACS.
+### Added
+
+- ESPHome devices work as sprinkler controllers
+- Automatic nightly backups
+- Rachio runs that LocalSky missed while it was off
+- Undo when you remove a source, bridge, zone or soil probe
+- Most settings apply without a restart
+
+### Security
+
+- Backups can no longer be opened by other users of the computer
+- Your home's location no longer appears in the log
+
+### Fixed
+
+- Watering continues after a restart
+- More reliable stopping and valve checks
+- Smaller fixes to radar, alerts, setup and phone pages
+
+Going back to an older version needs a backup from before this update.
 
 ## 1.2.4
 
-A new installation starts from **Open web UI**: the first setup step opens in Home Assistant, and LocalSky starts by itself with your settings at the end, without a restart by hand. Setup has a short way for weather only and shows the free weather services for the place you picked. LocalSky says when a sprinkler controller or every weather source has gone silent, since when, and what that means for watering. A home without a weather station or sprinklers no longer sees empty cards. History and Devices show their rows at once, also on a phone, and on wide screens what belongs together stands together. Stored sensor readings take about a tenth of the space, also in Home Assistant backups; the ones you have are moved in the background after the update.
+### Added
+
+- Setup opens from **Open web UI**
+- A shorter setup, with a weather-only path
+- Notices when a controller, a source or the connection goes silent
+- Faster pages and a much smaller database
+
+### Fixed
+
+- Smaller fixes to setup, tablets and wide screens
 
 ## 1.2.3
 
-Pages open with their values in them, also on a phone that is still downloading the app, and the app is about half as large to download. An open page keeps one connection to the server instead of three, so a third open tab no longer waits for good. The server keeps the animated radar's pictures and shares them with every device, so several tablets no longer use up the radar source's request limit; Home Assistant backups leave them out. In Australia, the Bureau of Meteorology's radar is a second source for the map. A deleted rule, restriction or schedule comes back with Undo, and every settings page saves the same way. A reading no source reports is unknown in Home Assistant instead of 0.
+### Added
+
+- Radar pictures are kept on your server and shared by all your devices
+- Bureau of Meteorology radar for Australia
+- Test notifications for your phone or browser
+- Undo for deleted rules, restrictions and schedules
+- Faster pages and a smaller download
+
+### Security
+
+- Saved passwords and keys go only to the server they were saved for
+- Logins inside addresses are hidden in Settings and the log
+
+### Fixed
+
+- Readings nobody reports show as unknown instead of 0
+- Smaller fixes to radar, rain gauges, notifications and setup
 
 ## 1.2.2
 
-Send test notification for ntfy and Slack, an ntfy access token in Settings, your own certificate authority through the new `extra_ca_certs` option, encrypted MQTT (TLS), rain gauges that reset at a set time such as 09:00, the radar drawn over the map again with a loop that no longer goes blank after a few zooms, Settings Devices in three plain views with every weather service listed, every notification channel on one page, a calmer interface and calmer dark themes, map answers kept across a restart, and History that opens faster.
+### Added
+
+- Encrypted MQTT (TLS) and your own certificate authority (option `extra_ca_certs`)
+- Test notifications for ntfy and Slack
+- Rain gauges that reset at a set time
+- A calmer interface, with simpler Devices, Radar and Notifications settings
+
+### Security
+
+- Diagnostics no longer include logins or keys
+- A saved ntfy token is used only with its own server
+
+### Fixed
+
+- Radar shows over the map again and stays visible after zooming
+- Smaller fixes to setup, schedules and phone pages
 
 ## 1.1.3
 
