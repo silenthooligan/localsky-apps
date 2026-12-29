@@ -8,7 +8,7 @@ LocalSky uses your weather, soil, and watering history to plan each zone's next 
 
 [![Latest release](https://raw.githubusercontent.com/silenthooligan/localsky/main/docs/assets/badges/release.svg)](https://github.com/silenthooligan/localsky-apps/releases/latest)
 
-**New in 1.2:** a nightly backup made by itself, a morning's watering that goes on after a restart, ESPHome devices as sprinkler controllers, settings that work as soon as you save them, setup that starts from **Open web UI** and ends on a running dashboard, with a short way for weather only, a calmer interface with Devices and Notifications settings in full view, **Send test notification** for ntfy and Slack, encrypted MQTT, your own certificate authority, and rain gauges that reset at a set time such as 09:00. The radar is drawn over the map again, and the server keeps its pictures for every device. [What changed](localsky/CHANGELOG.md)
+**New in 1.2:** metric or imperial in every reading, reason and notification, a nightly backup made by itself, a morning's watering that goes on after a restart, ESPHome devices as sprinkler controllers, settings that work as soon as you save them, setup that starts from **Open web UI** and ends on a running dashboard, with a short way for weather only, a calmer interface in plain words, **Send test notification** for ntfy and Slack, encrypted MQTT, your own certificate authority, and rain gauges that reset at a set time such as 09:00. The radar is drawn over the map again, and the server keeps its pictures for every device. [What changed](localsky/CHANGELOG.md)
 
 ## Install
 
