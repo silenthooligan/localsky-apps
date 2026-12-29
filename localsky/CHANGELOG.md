@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.2.6
+
+### Changed
+
+- Every form is easier to read and fill in
+- Choose the unit a device reports in; no more factors to look up
+- Every reading, reason and notification is in the units you chose
+- An MQTT controller's zones are set up in its form
+- Calmer pages in plain words, also in the guide
+- The About page says what LocalSky is for and what this installation runs
+- The LocalSky mark is redrawn
+
+### Fixed
+
+- The rain limits on the Irrigation page are the ones LocalSky skips at
+- OpenSprinkler takes the password you use in its app
+
+
 ## 1.2.5
 
 ### Added
